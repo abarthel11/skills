@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Async
+  short_description: Build scalable background Apex processing
+  default_prompt: Use $sf-async to build scalable background Apex processing for this
+    project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
