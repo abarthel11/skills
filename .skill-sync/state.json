@@ -16,6 +16,86 @@
     "docs": {
       "local": "8c3fb1b989313e12c3064ece4464ebe8dc2afee70483d0686b9bd7724907522b",
       "remote": "8c3fb1b989313e12c3064ece4464ebe8dc2afee70483d0686b9bd7724907522b"
+    },
+    "sf-apex": {
+      "local": "670965ebaa00832ce612b7ca307b32baf03f4a60f357f4aa51325bd58784470a",
+      "remote": "670965ebaa00832ce612b7ca307b32baf03f4a60f357f4aa51325bd58784470a"
+    },
+    "sf-async": {
+      "local": "e3a5dab936b96a14ab9d95f408f666809f6e76974cf2d93aa9b8242ac7927e03",
+      "remote": "e3a5dab936b96a14ab9d95f408f666809f6e76974cf2d93aa9b8242ac7927e03"
+    },
+    "sf-auth": {
+      "local": "2b0f7f8ca97f53558559cbba7ccbaa82d3082e8a025f337adf69fa239985f241",
+      "remote": "2b0f7f8ca97f53558559cbba7ccbaa82d3082e8a025f337adf69fa239985f241"
+    },
+    "sf-automation": {
+      "local": "125b715faf8960acaba6a5631bcd8d1b2a9dbed584ed655b30351caea237f2c7",
+      "remote": "125b715faf8960acaba6a5631bcd8d1b2a9dbed584ed655b30351caea237f2c7"
+    },
+    "sf-data": {
+      "local": "8ee93bed452f2184109ab82576ea665527a2caa3ad09510445b7eaea56cdf013",
+      "remote": "8ee93bed452f2184109ab82576ea665527a2caa3ad09510445b7eaea56cdf013"
+    },
+    "sf-development": {
+      "local": "1da1c374b76e9ea3563d9023179956735550b546c055982fb157705410bb409a",
+      "remote": "1da1c374b76e9ea3563d9023179956735550b546c055982fb157705410bb409a"
+    },
+    "sf-devops": {
+      "local": "6f0bda8162f71d0c0aa05955a08bc4390a6754ead2a6c1dcd7f044bbe06a0f15",
+      "remote": "6f0bda8162f71d0c0aa05955a08bc4390a6754ead2a6c1dcd7f044bbe06a0f15"
+    },
+    "sf-events": {
+      "local": "d6d7b44db1fef8bd1abbae9f54673b57e3804a95056f001a7e7aff7ffd30ef01",
+      "remote": "d6d7b44db1fef8bd1abbae9f54673b57e3804a95056f001a7e7aff7ffd30ef01"
+    },
+    "sf-fflib": {
+      "local": "e87d1caa242f4adb439fa63f553c1ca74da8574d58d3c0d370ec7ec5874d323d",
+      "remote": "e87d1caa242f4adb439fa63f553c1ca74da8574d58d3c0d370ec7ec5874d323d"
+    },
+    "sf-flow": {
+      "local": "320f6f039001876b62c8e8ccc0031e72062fd5276e0a81678d3d63f7693da3ba",
+      "remote": "320f6f039001876b62c8e8ccc0031e72062fd5276e0a81678d3d63f7693da3ba"
+    },
+    "sf-integration": {
+      "local": "867c5bb680c1d5bcea0d9beac8cf1da952032d6f95182d4d3b77db29e39e0c1f",
+      "remote": "867c5bb680c1d5bcea0d9beac8cf1da952032d6f95182d4d3b77db29e39e0c1f"
+    },
+    "sf-lwc": {
+      "local": "c0c8bbf82c845f9d692d944ac31ed61509b34f35987362452ab82f0d3ceebcb3",
+      "remote": "c0c8bbf82c845f9d692d944ac31ed61509b34f35987362452ab82f0d3ceebcb3"
+    },
+    "sf-metadata": {
+      "local": "d4994a94c8a03dfb43977d9ef030ebc15b2a66f1205c293411a9637b1f363e6d",
+      "remote": "d4994a94c8a03dfb43977d9ef030ebc15b2a66f1205c293411a9637b1f363e6d"
+    },
+    "sf-performance": {
+      "local": "aa05d96bfee2bb48a6321b0bba9af78f9c5ed8258dd12e32f0896ee9817ac763",
+      "remote": "aa05d96bfee2bb48a6321b0bba9af78f9c5ed8258dd12e32f0896ee9817ac763"
+    },
+    "sf-project": {
+      "local": "a2f14cf28f55d1d8bed286edcaf292507842a512db3512629d5dae736d353244",
+      "remote": "a2f14cf28f55d1d8bed286edcaf292507842a512db3512629d5dae736d353244"
+    },
+    "sf-release-execute": {
+      "local": "fe9dcc2fbdc2f01f58b19ebf5646d98dc6704bdd8b968ccf57e9c2473ea9d0a6",
+      "remote": "fe9dcc2fbdc2f01f58b19ebf5646d98dc6704bdd8b968ccf57e9c2473ea9d0a6"
+    },
+    "sf-release-prep": {
+      "local": "d18e4308698546d03eb15c2476ff821e12f1084a1f53551592ade313564bada9",
+      "remote": "d18e4308698546d03eb15c2476ff821e12f1084a1f53551592ade313564bada9"
+    },
+    "sf-review": {
+      "local": "98ea3f593ecf448761d4b587cd6813320427bc8df0d9bfdd850aa94cc827c19b",
+      "remote": "98ea3f593ecf448761d4b587cd6813320427bc8df0d9bfdd850aa94cc827c19b"
+    },
+    "sf-security": {
+      "local": "65b149d2acdf7b2b62e89f251ce4f360eba2f3894ec0ac6884b1d73148b336e9",
+      "remote": "65b149d2acdf7b2b62e89f251ce4f360eba2f3894ec0ac6884b1d73148b336e9"
+    },
+    "sf-testing": {
+      "local": "39a1140c27e2f1b50252b581e51f3fd125331bc0a18eadc157fc2ac49c7cd066",
+      "remote": "39a1140c27e2f1b50252b581e51f3fd125331bc0a18eadc157fc2ac49c7cd066"
     }
   }
 }
