@@ -8,6 +8,10 @@
     "skill-sync": {
       "local": "a621c38d2bdbed866976ade5baeeaea883a933ff363b22dc8c4de9394e571813",
       "remote": "a621c38d2bdbed866976ade5baeeaea883a933ff363b22dc8c4de9394e571813"
+    },
+    "brainstorm": {
+      "local": "d65b78e60c7fbddd825e7a82cf764eb1eaffb9befdb1f38eea8e40a2d4b1f83a",
+      "remote": "d65b78e60c7fbddd825e7a82cf764eb1eaffb9befdb1f38eea8e40a2d4b1f83a"
     }
   }
 }
