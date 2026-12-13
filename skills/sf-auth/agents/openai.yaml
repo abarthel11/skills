@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Auth
+  short_description: Configure secure Salesforce authentication
+  default_prompt: Use $sf-auth to configure secure Salesforce authentication for this
+    project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
