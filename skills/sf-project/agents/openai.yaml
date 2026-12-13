@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Project
+  short_description: Scaffold Salesforce DX projects and tooling
+  default_prompt: Use $sf-project to scaffold Salesforce DX projects and tooling for
+    this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
