@@ -4,6 +4,10 @@
     "readme-generator": {
       "local": "82bfdb64abc1ab96df24ffea1d6ce99c62c655ae5ef6cc7f62033f97b307cf33",
       "remote": "82bfdb64abc1ab96df24ffea1d6ce99c62c655ae5ef6cc7f62033f97b307cf33"
+    },
+    "skill-sync": {
+      "local": "a621c38d2bdbed866976ade5baeeaea883a933ff363b22dc8c4de9394e571813",
+      "remote": "a621c38d2bdbed866976ade5baeeaea883a933ff363b22dc8c4de9394e571813"
     }
   }
 }
