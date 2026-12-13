@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Performance
+  short_description: Improve Salesforce scalability and performance
+  default_prompt: Use $sf-performance to improve Salesforce scalability and performance
+    for this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
