@@ -1,0 +1,14 @@
+interface:
+  display_name: Brainstorm
+  short_description: Research and recommend scalable technical solutions
+  default_prompt: Use $brainstorm to research the best approach for this problem and
+    recommend a solution.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
