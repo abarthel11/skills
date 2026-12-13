@@ -55,6 +55,33 @@ Browse the [skill collection](skills/). Copy the complete skill folder into your
 | [skill-sync](skills/skill-sync/SKILL.md) | Compare, back up, import, and reconcile personal skill versions safely. |
 | [docs](skills/docs/SKILL.md) | Scaffold, build, preview, and optionally publish static project documentation sites. |
 
+### Salesforce development toolkit
+
+Use [sf-development](skills/sf-development/SKILL.md) to coordinate specialist skills and shared engineering standards.
+
+| Skill | Description |
+| --- | --- |
+| [sf-development](skills/sf-development/SKILL.md) | Coordinate Salesforce engineering standards and specialist workflows. |
+| [sf-project](skills/sf-project/SKILL.md) | Initialize Salesforce DX projects and tooling. |
+| [sf-fflib](skills/sf-fflib/SKILL.md) | Configure FFLib architecture, factories, facades and ApexMocks. |
+| [sf-lwc](skills/sf-lwc/SKILL.md) | Build maintainable Lightning Web Components and utilities. |
+| [sf-apex](skills/sf-apex/SKILL.md) | Develop clean, reusable and testable Apex. |
+| [sf-metadata](skills/sf-metadata/SKILL.md) | Design and manage Salesforce metadata. |
+| [sf-integration](skills/sf-integration/SKILL.md) | Design external integrations and reusable HTTP clients. |
+| [sf-auth](skills/sf-auth/SKILL.md) | Manage OAuth, External Client Apps and credentials. |
+| [sf-events](skills/sf-events/SKILL.md) | Design Platform Events, CDC and Pub/Sub integrations. |
+| [sf-async](skills/sf-async/SKILL.md) | Build scalable asynchronous processing. |
+| [sf-automation](skills/sf-automation/SKILL.md) | Coordinate automation and shared bypass policy. |
+| [sf-flow](skills/sf-flow/SKILL.md) | Develop and validate Salesforce Flows. |
+| [sf-data](skills/sf-data/SKILL.md) | Design data models, selectors and queries. |
+| [sf-security](skills/sf-security/SKILL.md) | Review Salesforce application security. |
+| [sf-testing](skills/sf-testing/SKILL.md) | Create unit, integration and Jest tests. |
+| [sf-review](skills/sf-review/SKILL.md) | Review code, standards and technical debt. |
+| [sf-performance](skills/sf-performance/SKILL.md) | Investigate Salesforce limits and performance. |
+| [sf-devops](skills/sf-devops/SKILL.md) | Configure validation, CI/CD and deployments. |
+| [sf-release-prep](skills/sf-release-prep/SKILL.md) | Assess upcoming seasonal release impacts and opportunities. |
+| [sf-release-execute](skills/sf-release-execute/SKILL.md) | Execute approved compatible API and metadata upgrades. |
+
 ## Skill synchronization
 
 The [Skill Sync](skills/skill-sync/SKILL.md) workflow uses a versioned [baseline](.skill-sync/state.json) to detect changes and conflicts. Start with a read-only status check. Never commit credentials or confidential skill content to this public repository, and never automatically propagate deletions.
