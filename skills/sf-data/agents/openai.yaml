@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Data
+  short_description: Design queries, selectors and data operations
+  default_prompt: Use $sf-data to design queries, selectors and data operations for
+    this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
