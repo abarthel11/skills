@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Metadata
+  short_description: Design and manage Salesforce metadata
+  default_prompt: Use $sf-metadata to design and manage Salesforce metadata for this
+    project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
