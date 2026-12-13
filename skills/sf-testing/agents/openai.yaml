@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Testing
+  short_description: Create Apex, LWC and integration tests
+  default_prompt: Use $sf-testing to create Apex, LWC and integration tests for this
+    project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
