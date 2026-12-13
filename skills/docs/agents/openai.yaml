@@ -1,0 +1,11 @@
+interface:
+  display_name: Docs
+  short_description: Scaffold and publish project documentation sites
+  default_prompt: Use $docs to set up a documentation site for this project.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

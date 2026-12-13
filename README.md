@@ -53,6 +53,7 @@ Browse the [skill collection](skills/). Copy the complete skill folder into your
 | [readme-generator](skills/readme-generator/SKILL.md) | Generate, refresh, or audit repository READMEs from source code and configuration. |
 | [brainstorm](skills/brainstorm/SKILL.md) | Research technical decisions using repository evidence, current docs, and community experience. |
 | [skill-sync](skills/skill-sync/SKILL.md) | Compare, back up, import, and reconcile personal skill versions safely. |
+| [docs](skills/docs/SKILL.md) | Scaffold, build, preview, and optionally publish static project documentation sites. |
 
 ## Skill synchronization
 
