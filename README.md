@@ -48,4 +48,6 @@ Browse the [skill collection](skills/). Copy the complete skill folder into your
 
 ## Skill index
 
-No completed skills have been added yet. Use the template to create the first one.
+| Skill | Description |
+| --- | --- |
+| [readme-generator](skills/readme-generator/SKILL.md) | Generate, refresh, or audit repository READMEs from source code and configuration. |

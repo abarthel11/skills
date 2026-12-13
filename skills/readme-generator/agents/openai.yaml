@@ -1,0 +1,4 @@
+interface:
+  display_name: "README Generator"
+  short_description: "Generate accurate, useful repository READMEs"
+  default_prompt: "Use $readme-generator to create or update a README for this repository."
