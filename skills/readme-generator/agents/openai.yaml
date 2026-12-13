@@ -1,4 +1,13 @@
 interface:
-  display_name: "README Generator"
-  short_description: "Generate accurate, useful repository READMEs"
-  default_prompt: "Use $readme-generator to create or update a README for this repository."
+  display_name: README Generator
+  short_description: Generate accurate, useful repository READMEs
+  default_prompt: Use $readme-generator to create or update a README for this repository.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
