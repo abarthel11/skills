@@ -1,0 +1,23 @@
+---
+name: sf-lwc
+description: 'Create, refactor and test Lightning Web Components, thin component JavaScript, reusable domain utility LWCs, accessible SLDS UI and Salesforce data access.'
+---
+
+# SF LWC
+
+## Shared engineering contract
+
+- Inspect the target repository, project instructions, package directories, installed frameworks, API versions and target org capabilities. Verify current official Salesforce documentation and upstream FFLib/Nebula Logger docs when relevant; respect the project's compatibility and do not blindly upgrade. Use Brainstorm for material architectural choices.
+- Prioritize maintainability and reuse: search existing domain-specific utilities/services/selectors first, then appropriate general utilities; extend rather than duplicate. Prefer domain-specific modules for new reusable logic. Keep LWC main JS thin, component-only logic in helper.js, shared logic in API module LWCs. Keep Apex clean, focused, bulk-safe and FFLib-oriented; avoid magic strings, numbers and other values: reusable fixed values in XyzCons, class-local fixed values declared at the top, configurable values in appropriate metadata and UI messages in Custom Labels. Never store secrets in constants or source.
+- Prefer FFLib Apex Common + ApexMocks and Nebula Logger. Use the installed compatible versions; do not introduce dependencies or migrate architecture silently. Use explicit security/data access choices, least privilege, meaningful errors and no sensitive logs.
+- Write unit tests by default with isolated dependencies (ApexMocks for Apex; Jest for LWC). Selectors and trigger handlers use integration tests; trigger handler happy path via actual DML is mandatory, with relevant bulk/negative/bypass cases. Every Apex test has at least one meaningful Assert.xxx assertion (ApexMocks verification supplements it).
+- Refactor debt within the changed scope safely; report unrelated debt separately. Preserve existing conventions and files; avoid destructive edits, unauthorized installs, live org changes, production deployment or public disclosure. Explicitly identify target org; validate in authorized environment, document failed/unavailable checks and rollback. Never pretend a test or deployment ran.
+- Load relevant detailed standards from sf-development/references if accessible: resolve the installed skill by exact frontmatter name or sibling GitHub skill folder, not a hardcoded storage ID. If unavailable, use this contract and the specialist instructions; do not block or invent missing content.
+
+- Read adjacent bundles and existing utility API modules. Keep the main component JS as simple as possible: state, public API, lifecycle, wire/event handlers and orchestration only. Move nontrivial component-specific transformations and logic into helper.js (relative import). Keep helpers pure where practical and pass inputs explicitly.
+- For potentially reusable code, first extend existing domain-specific API module (e.g. accountUtils), then appropriate general module; create a domain-specific utility if no suitable home, general only for truly cross-domain concerns. Export from the bundle's matching main JS and import via c/moduleName; do not import another bundle's internal helper directly. Avoid catch-all Utils, circular imports and unnecessary splitting.
+- Use named const values, component constants.js or domain-specific shared constants modules, Custom Labels for UI text; no magic values. Use camelCase folder/file names, handleAction methods, lowercase custom events and appropriate kebab-case markup; maintain public APIs.
+- Prefer base components/SLDS and Lightning Data Service/UI API, then suitable GraphQL wire adapters; use Apex when needed. Verify feature availability, caching/refresh, permissions, loading, error/empty states and accessibility. For async searches debounce where appropriate, guard stale/out-of-order results, use bounded pages and stable ordering. Never expose secrets in JS. Keep Apex controllers thin and delegate to service facade.
+- Integrate installed Nebula Logger LWC API for durable logs; use safe error normalization and accessible user feedback. Do not log tokens or sensitive data.
+- Generate appropriate .js-meta.xml targets and API version, optional helper/constant modules only where needed, Jest tests of user-visible behavior, events, errors and utility outputs. Mock wire adapters and Apex; do not depend on org/network. Test existing and new components.
+- Sources: https://developer.salesforce.com/docs/platform/lwc/guide/js-share-code and https://developer.salesforce.com/docs/platform/lwc/guide/data-guidelines.html .

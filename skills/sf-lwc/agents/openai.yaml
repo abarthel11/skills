@@ -1,0 +1,14 @@
+interface:
+  display_name: SF LWC
+  short_description: Develop maintainable Lightning Web Components
+  default_prompt: Use $sf-lwc to develop maintainable Lightning Web Components for
+    this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
