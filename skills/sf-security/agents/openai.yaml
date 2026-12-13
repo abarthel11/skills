@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Security
+  short_description: Implement Salesforce access and security
+  default_prompt: Use $sf-security to implement Salesforce access and security for
+    this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
