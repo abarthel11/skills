@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Sync"
+  short_description: "Safely sync personal skills with GitHub"
+  default_prompt: "Use $skill-sync to check the sync status of my personal skills."

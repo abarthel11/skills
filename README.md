@@ -51,3 +51,8 @@ Browse the [skill collection](skills/). Copy the complete skill folder into your
 | Skill | Description |
 | --- | --- |
 | [readme-generator](skills/readme-generator/SKILL.md) | Generate, refresh, or audit repository READMEs from source code and configuration. |
+| [skill-sync](skills/skill-sync/SKILL.md) | Compare, back up, import, and reconcile personal skill versions safely. |
+
+## Skill synchronization
+
+The [Skill Sync](skills/skill-sync/SKILL.md) workflow uses a versioned [baseline](.skill-sync/state.json) to detect changes and conflicts. Start with a read-only status check. Never commit credentials or confidential skill content to this public repository, and never automatically propagate deletions.
