@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Apex
+  short_description: Build clean, reusable and testable Apex
+  default_prompt: Use $sf-apex to build clean, reusable and testable Apex for this
+    project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
