@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Events
+  short_description: Design Salesforce event-driven integrations
+  default_prompt: Use $sf-events to design Salesforce event-driven integrations for
+    this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
