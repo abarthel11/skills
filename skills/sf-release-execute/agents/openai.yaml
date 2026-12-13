@@ -1,0 +1,14 @@
+interface:
+  display_name: SF Release Execute
+  short_description: Execute approved Salesforce release upgrades
+  default_prompt: Use $sf-release-execute to execute approved Salesforce release upgrades
+    for this project.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
